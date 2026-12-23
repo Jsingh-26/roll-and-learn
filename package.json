@@ -23,5 +23,9 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
+  }
 }
